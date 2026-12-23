@@ -1,12 +1,227 @@
 {
-  "after": 1718,
+  "after": 3619,
   "unique_sources": 659,
   "extraction": "ckw-initial-source-v1",
   "files": [
     {
       "file": "atoms.jsonl",
-      "bytes": 1947928,
-      "sha256": "86a729760298a9f8c49b7b3ffe4081718a49001b96af0501d40e27e24d2db0a7"
+      "bytes": 5015987,
+      "sha256": "19e900f77c51461f86e01c56546b4ae6dc5fcc7b2bf08e42836a26ea87138a8b"
+    },
+    {
+      "file": "atoms_2015Q2.jsonl",
+      "bytes": 34269,
+      "sha256": "70fac30f333b9804e79702a946aefbc49ef2143a5de93825c58375ed7850e1c6"
+    },
+    {
+      "file": "atoms_2016Q1.jsonl",
+      "bytes": 33748,
+      "sha256": "897ebc33a02cb9c4050019f8f5b819c5e58e0513910bd55179ecbfd688fe9554"
+    },
+    {
+      "file": "atoms_2016Q3.jsonl",
+      "bytes": 94496,
+      "sha256": "aabc0db1e1dbb41ab41a9e334f5b90c6b4a453b3ff11ef9b5859ac1cd4339b78"
+    },
+    {
+      "file": "atoms_2016Q4.jsonl",
+      "bytes": 83809,
+      "sha256": "676c2c090f0e3f6ccd3ed14a2e61f73095a234e9fc9667029210a46f2307a888"
+    },
+    {
+      "file": "atoms_2017Q1.jsonl",
+      "bytes": 146599,
+      "sha256": "820fce5ee71638a19564883b1b3553317b49282747f79e70abaaa616d7b1e351"
+    },
+    {
+      "file": "atoms_2017Q2.jsonl",
+      "bytes": 121063,
+      "sha256": "fb6b1802a436206052b517865cd66c69f6b86505f3b79990dac1599b82a15cf1"
+    },
+    {
+      "file": "atoms_2017Q3.jsonl",
+      "bytes": 83093,
+      "sha256": "c78fd4c176cbf2f4dc827928b5328ce7b3a1455c6888544d71e808ef7d74a899"
+    },
+    {
+      "file": "atoms_2017Q4.jsonl",
+      "bytes": 136449,
+      "sha256": "90b23f2fa4fbb9485e42953ad6e0923bda73a62502c91394cc67ea0e66d80c0e"
+    },
+    {
+      "file": "atoms_2018Q1.jsonl",
+      "bytes": 237932,
+      "sha256": "7d2bd0e0fa484e42d38a4945e056fbb6efc1e66c0513a2d45ee241c23d2f4611"
+    },
+    {
+      "file": "atoms_2018Q2.jsonl",
+      "bytes": 420327,
+      "sha256": "ca53c7126976c8e56ce864256d831de1a6572badd362c0bb620166676d638789"
+    },
+    {
+      "file": "atoms_2018Q3.jsonl",
+      "bytes": 191050,
+      "sha256": "d14729c6150855aea00aca00c6733733d19711c4689d3ae4af520475dc14a22d"
+    },
+    {
+      "file": "atoms_2018Q4.jsonl",
+      "bytes": 219795,
+      "sha256": "5061d758639862cc036968f4cd11cce0884b2d2c2d4bd2aa0734c97e766c7f74"
+    },
+    {
+      "file": "atoms_2019Q1.jsonl",
+      "bytes": 172864,
+      "sha256": "7cfee38b189eb257e19e435ea40e7f149beb94392ca61c48fcf9194cc5e1e693"
+    },
+    {
+      "file": "atoms_2019Q2.jsonl",
+      "bytes": 59650,
+      "sha256": "ca3bdfdec7566bfa5ab5606d4a8a06fffb99af77f08ad6d4b6945c07448675e1"
+    },
+    {
+      "file": "atoms_2019Q3.jsonl",
+      "bytes": 51286,
+      "sha256": "7e741e84b03d5c80ba09b088c423b829b72f0708d1f0f9ca80719086d6f23869"
+    },
+    {
+      "file": "atoms_2019Q4.jsonl",
+      "bytes": 30538,
+      "sha256": "ecbea28796ad860020563593b465b1375096f8f171c180af25c14cb205df671d"
+    },
+    {
+      "file": "atoms_2020Q1.jsonl",
+      "bytes": 42142,
+      "sha256": "7bf31fef9e887a778627280eff4b9d398bc47b06bbaa50e619729e838d93389f"
+    },
+    {
+      "file": "atoms_2020Q2.jsonl",
+      "bytes": 108399,
+      "sha256": "4275f2e4a7731e616f9ff6a8c27060ed02dc15de5109fde582ba7b0e0f3034a2"
+    },
+    {
+      "file": "atoms_2020Q3.jsonl",
+      "bytes": 124190,
+      "sha256": "44e72479e126bc0cfcede009ca5505603763d2f713f4bfaeb6802379d794a893"
+    },
+    {
+      "file": "atoms_2020Q4.jsonl",
+      "bytes": 121331,
+      "sha256": "6ab70f8ee321bb339ecb13869203e0d6f010b3e59b0de43057f0fc0fa5cf047f"
+    },
+    {
+      "file": "atoms_2021Q1.jsonl",
+      "bytes": 41240,
+      "sha256": "53d5364a30241525428fcf474497acb35b46f0ffb1e4f17929f3ac4654f53c0e"
+    },
+    {
+      "file": "atoms_2021Q2.jsonl",
+      "bytes": 16770,
+      "sha256": "be71a487fe0b2c634e5b639785b871348abc5431ecef506d4f966a0e64aa03ad"
+    },
+    {
+      "file": "atoms_2021Q3.jsonl",
+      "bytes": 37552,
+      "sha256": "a19d0d76ec71d1a22c3415a18de9d2bdc0ddead3e1bb0e41def3bc1f4dd65487"
+    },
+    {
+      "file": "atoms_2021Q4.jsonl",
+      "bytes": 25136,
+      "sha256": "3153bcf362afd25c17966bbb6b3034840c612ae9eefdcdef33356ccf0339b8ed"
+    },
+    {
+      "file": "atoms_2022Q1.jsonl",
+      "bytes": 15578,
+      "sha256": "6d852bc3e9df00099230281ce20771a1db4041d5ee58eb2bed7c33a3450ac123"
+    },
+    {
+      "file": "atoms_2022Q2.jsonl",
+      "bytes": 12024,
+      "sha256": "091b911a825c4b19478b26041173b9adc87734db448ac9f5aaa20261888c06a2"
+    },
+    {
+      "file": "atoms_2022Q3.jsonl",
+      "bytes": 7174,
+      "sha256": "ec3fc5391a305a9707ce383a3617a18d7e3e0a516012e8682e0da3cad52c1c35"
+    },
+    {
+      "file": "atoms_2023Q1.jsonl",
+      "bytes": 6152,
+      "sha256": "850d3b41c10da002539356cf9c0fbed3dd380a45a08b376dc2e3e8e7301d8074"
+    },
+    {
+      "file": "atoms_2023Q2.jsonl",
+      "bytes": 4526,
+      "sha256": "7fbc5e44b04e25cea2b16275ff0034cdf2fba307b5e41fdacbd87ede4314a4a6"
+    },
+    {
+      "file": "atoms_2023Q3.jsonl",
+      "bytes": 41118,
+      "sha256": "aee03efc7181d6226948c8b6a38ebb85a1d09de900b8c56cdca432728c2edf45"
+    },
+    {
+      "file": "atoms_2023Q4.jsonl",
+      "bytes": 75132,
+      "sha256": "751fc76acc74748149afe20a64266198dbdcd4577a8dc7b607a3d5518edb4707"
+    },
+    {
+      "file": "atoms_2024Q1.jsonl",
+      "bytes": 62020,
+      "sha256": "82c9bb60142335034849c7891654bfd1a744e324f54b8a395c0c8b9f8519aeb1"
+    },
+    {
+      "file": "atoms_2024Q2.jsonl",
+      "bytes": 52690,
+      "sha256": "3e3d61909ed287cb1c146e8c1941f2059a82de3adffbb7a18d338a0cf2126bb5"
+    },
+    {
+      "file": "atoms_2024Q3.jsonl",
+      "bytes": 60226,
+      "sha256": "354747587ef597785c2651cca839f87dad7a2057e6479b4b94e97fe88d3ddfec"
+    },
+    {
+      "file": "atoms_2024Q4.jsonl",
+      "bytes": 10360,
+      "sha256": "192389b2369beda7dfaaa7c22b7012320e089f013b5025a999aba1693651c7fa"
+    },
+    {
+      "file": "atoms_2025Q1.jsonl",
+      "bytes": 64162,
+      "sha256": "f3bfbfbaa2d468b93403a0019222cf0738145e4c1f22818ce55755bdd502d16d"
+    },
+    {
+      "file": "atoms_2025Q2.jsonl",
+      "bytes": 103030,
+      "sha256": "9f7ba43f4514936b6a595987c8c144c440759f8674b1081855b4fb8877299c55"
+    },
+    {
+      "file": "atoms_2025Q3.jsonl",
+      "bytes": 123880,
+      "sha256": "5b6ae3d18814da6ce3206892cd5f125405646d7cfb53a87976ccb189465d6f14"
+    },
+    {
+      "file": "atoms_2025Q4.jsonl",
+      "bytes": 128943,
+      "sha256": "70186d24161fe670b06adc96c4d826cc687f92969fc8cf7aa17e10d3ffdf8370"
+    },
+    {
+      "file": "atoms_2026Q1.jsonl",
+      "bytes": 98849,
+      "sha256": "2fbfd9ea0187065030bf508ba7577165c4e9a764776838c021c79602f32c0e09"
+    },
+    {
+      "file": "atoms_2026Q2.jsonl",
+      "bytes": 107169,
+      "sha256": "a26ba6cb67ae5820817b42d2e6814e41114f38995ac9ec165d296081aa18afd1"
+    },
+    {
+      "file": "atoms_2026Q3.jsonl",
+      "bytes": 116185,
+      "sha256": "a3856ea4684b43de2352b1ee8c70af7699fe6d9232263c67752e3f6346f6b8b6"
+    },
+    {
+      "file": "atoms_2026Q4.jsonl",
+      "bytes": 1293041,
+      "sha256": "7863d45aa3c467c4725269f2ab95a4b8c6d1d4c0f3a15404cbfd2afd0d5c1200"
     }
   ]
 }
